@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Headquarters Investment Company | Strategic Capital & Wealth Growth</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              950: '#060F1E',
+              900: '#0A192F',
+              800: '#112240',
+              700: '#1D3557',
+            },
+            gold: {
+              400: '#E5C158',
+              500: '#D4AF37',
+              600: '#B59224',
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            serif: ['Playfair Display', 'serif'],
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-gold-500 selection:text-navy-950">
+
+  <!-- Navigation -->
+  <header class="sticky top-0 z-40 bg-navy-900/95 backdrop-blur border-b border-white/10 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-lg bg-gold-500 text-navy-950 font-serif font-bold text-xl flex items-center justify-center shadow">
+          H
+        </div>
+        <div>
+          <span class="font-serif text-lg sm:text-xl font-bold tracking-wide block leading-tight">HEADQUARTERS</span>
+          <span class="text-[11px] uppercase tracking-[0.22em] text-gold-400 block">Investment Company</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-200">
+        <a href="#about" class="hover:text-gold-400 transition">About</a>
+        <a href="#sectors" class="hover:text-gold-400 transition">Sectors</a>
+        <a href="#calculator" class="hover:text-gold-400 transition">Return Estimator</a>
+        <a href="#process" class="hover:text-gold-400 transition">Process</a>
+        <a href="#contact" class="px-5 py-2.5 rounded-md bg-gold-500 text-navy-950 font-semibold hover:bg-gold-400 transition">
+          Book Consultation
+        </a>
+      </nav>
+
+      <button id="menuBtn" aria-label="Toggle Menu" class="md:hidden p-2 rounded-md text-slate-200 hover:bg-white/10">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="hidden md:hidden bg-navy-800 border-t border-white/10 px-4 py-4 space-y-3 text-sm">
+      <a href="#about" class="block py-2 text-slate-200 hover:text-gold-400">About</a>
+      <a href="#sectors" class="block py-2 text-slate-200 hover:text-gold-400">Sectors</a>
+      <a href="#calculator" class="block py-2 text-slate-200 hover:text-gold-400">Return Estimator</a>
+      <a href="#process" class="block py-2 text-slate-200 hover:text-gold-400">Process</a>
+      <a href="#contact" class="block py-2.5 text-center rounded-md bg-gold-500 text-navy-950 font-semibold">Book Consultation</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative bg-navy-900 text-white overflow-hidden">
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,_rgba(212,175,55,0.16),_transparent_45%)]"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-28 relative">
+      <div class="max-w-3xl">
+        <span class="inline-block px-3.5 py-1 rounded-full bg-white/10 border border-gold-500/40 text-gold-400 text-xs font-semibold uppercase tracking-widest mb-6">
+          Disciplined Capital Allocation
+        </span>
+        <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight mb-6">
+          Building Resilient Wealth Through Strategic Investments.
+        </h1>
+        <p class="text-slate-300 text-lg sm:text-xl leading-relaxed mb-9 max-w-2xl">
+          Headquarters Investment Company partners with individuals, family offices, and institutions to deploy capital across high-conviction real estate, private equity, and fixed-income opportunities.
+        </p>
+        <div class="flex flex-wrap gap-4">
+          <a href="#contact" class="px-7 py-3.5 rounded-md bg-gold-500 text-navy-950 font-semibold hover:bg-gold-400 transition shadow-lg">
+            Schedule Private Briefing
+          </a>
+          <a href="#calculator" class="px-7 py-3.5 rounded-md border border-white/25 text-white font-medium hover:bg-white/10 transition">
+            Model Projected Returns
+          </a>
+        </div>
+      </div>
+
+      <!-- Key Metrics Bar -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 mt-16 pt-10 border-t border-white/15">
+        <div>
+          <p class="font-serif text-3xl sm:text-4xl font-bold text-gold-400">$140M+</p>
+          <p class="text-sm text-slate-300 mt-1">Assets Under Advisory</p>
+        </div>
+        <div>
+          <p class="font-serif text-3xl sm:text-4xl font-bold text-gold-400">12.4%</p>
+          <p class="text-sm text-slate-300 mt-1">Historical Target Net IRR</p>
+        </div>
+        <div>
+          <p class="font-serif text-3xl sm:text-4xl font-bold text-gold-400">4 Core</p>
+          <p class="text-sm text-slate-300 mt-1">Diversified Asset Classes</p>
+        </div>
+        <div>
+          <p class="font-serif text-3xl sm:text-4xl font-bold text-gold-400">100%</p>
+          <p class="text-sm text-slate-300 mt-1">Transparent Quarterly Reporting</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
+      <div>
+        <span class="text-xs font-bold uppercase tracking-widest text-gold-600">Our Mandate</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900 mt-2 mb-5">
+          Capital Preservation First. Sustainable Compounding Always.
+        </h2>
+        <p class="text-slate-600 leading-relaxed mb-4">
+          At Headquarters Investment Company, every investment undergoes rigorous institutional due diligence, downside stress-testing, and active governance before a single dollar is committed.
+        </p>
+        <p class="text-slate-600 leading-relaxed mb-6">
+          Whether you are structuring long-term generational wealth or optimizing corporate treasury reserves, our advisory team builds tailored portfolios aligned with your liquidity horizon and risk appetite.
+        </p>
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div class="p-4 rounded-lg bg-slate-50 border border-slate-200">
+            <h3 class="font-semibold text-navy-900">Independent Governance</h3>
+            <p class="text-sm text-slate-600 mt-1">Dedicated risk committee oversight on all portfolio allocations.</p>
+          </div>
+          <div class="p-4 rounded-lg bg-slate-50 border border-slate-200">
+            <h3 class="font-semibold text-navy-900">Aligned Incentives</h3>
+            <p class="text-sm text-slate-600 mt-1">Principal co-investment alongside client capital in core funds.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-navy-900 text-white rounded-2xl p-8 sm:p-10 shadow-xl border border-navy-700">
+        <h3 class="font-serif text-2xl font-bold text-gold-400 mb-6">Investment Principles</h3>
+        <ul class="space-y-5">
+          <li class="flex gap-4">
+            <span class="w-8 h-8 rounded-full bg-gold-500/20 text-gold-400 font-bold flex items-center justify-center shrink-0">1</span>
+            <div>
+              <h4 class="font-semibold">Asymmetric Risk-Reward</h4>
+              <p class="text-sm text-slate-300 mt-1">We target real assets and cash-flowing businesses backed by tangible collateral.</p>
+            </div>
+          </li>
+          <li class="flex gap-4">
+            <span class="w-8 h-8 rounded-full bg-gold-500/20 text-gold-400 font-bold flex items-center justify-center shrink-0">2</span>
+            <div>
+              <h4 class="font-semibold">Direct Transparency</h4>
+              <p class="text-sm text-slate-300 mt-1">Real-time investor statements, audited annual accounts, and direct partner access.</p>
+            </div>
+          </li>
+          <li class="flex gap-4">
+            <span class="w-8 h-8 rounded-full bg-gold-500/20 text-gold-400 font-bold flex items-center justify-center shrink-0">3</span>
+            <div>
+              <h4 class="font-semibold">Multi-Currency Flexibility</h4>
+              <p class="text-sm text-slate-300 mt-1">Structured options in both USD and local currency instruments to hedge inflation.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Investment Sectors -->
+  <section id="sectors" class="py-20 bg-slate-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-gold-600">Portfolio Pillars</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900 mt-2">Core Investment Sectors</h2>
+        <p class="text-slate-600 mt-3">Click any strategy below to review target horizons, minimum commitments, and risk profile.</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6" id="sectorGrid"></div>
+    </div>
+  </section>
+
+  <!-- Return Estimator -->
+  <section id="calculator" class="py-20 bg-navy-900 text-white">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-wrap items-end justify-between gap-4 mb-10">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-gold-400">Interactive Tool</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold mt-2">Compound Growth Estimator</h2>
+        </div>
+        <div class="inline-flex rounded-lg bg-navy-800 p-1 border border-white/10">
+          <button type="button" data-currency="USD" class="curr-btn px-4 py-1.5 rounded-md text-sm font-semibold bg-gold-500 text-navy-950">USD ($)</button>
+          <button type="button" data-currency="KES" class="curr-btn px-4 py-1.5 rounded-md text-sm font-semibold text-slate-300 hover:text-white">KES</button>
+        </div>
+      </div>
+
+      <div class="bg-navy-800 rounded-2xl p-6 sm:p-10 border border-white/10 grid lg:grid-cols-2 gap-10">
+        <div class="space-y-6">
+          <div>
+            <div class="flex justify-between text-sm mb-2">
+              <label for="capitalInput" class="text-slate-300 font-medium">Initial Capital Commitment</label>
+              <span id="capitalDisplay" class="font-bold text-gold-400">$25,000</span>
+            </div>
+            <input id="capitalInput" type="range" min="5000" max="500000" step="5000" value="25000" class="w-full accent-gold-500 cursor-pointer" />
+          </div>
+
+          <div>
+            <div class="flex justify-between text-sm mb-2">
+              <label for="yearsInput" class="text-slate-300 font-medium">Investment Horizon</label>
+              <span id="yearsDisplay" class="font-bold text-gold-400">5 Years</span>
+            </div>
+            <input id="yearsInput" type="range" min="1" max="15" step="1" value="5" class="w-full accent-gold-500 cursor-pointer" />
+          </div>
+
+          <div>
+            <span class="block text-sm text-slate-300 font-medium mb-2">Portfolio Mandate</span>
+            <div class="grid grid-cols-3 gap-3">
+              <button type="button" data-rate="0.08" data-tier="Conservative (8%)" class="tier-btn py-2.5 px-3 rounded-lg border border-white/15 text-xs sm:text-sm font-medium hover:border-gold-400">
+                Conservative<br><span class="text-gold-400 font-bold">8% p.a.</span>
+              </button>
+              <button type="button
